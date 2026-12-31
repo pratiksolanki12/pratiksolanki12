@@ -9,9 +9,10 @@
 </p>
 
 - <h4 >  Co-Founder at @7Blocks</h4>
-- <h4>🚀 MERN Stack Developer || 💻 Passionate Coder || 🧠 DSA Enthusiast.</h4>
-- <h4>🔧 Focused on writing clean, efficient, and maintainable code</h4>
-- <h4>🧩 Actively practicing DSA to improve coding logic and efficiency</h4>
+- <h4>🔍 Always exploring new technologies and improving development workflows.</h4>
+- <h4>🌐 Experienced in developing responsive and dynamic applications using the MERN Stack.</h4>
+- <h4>🤝 Interested in collaborating on innovative projects and open-source contributions.</h4>
+- <h4>⚡ Focused on writing clean, efficient, reusable, and maintainable code.</h4>
 
 </div>
 
