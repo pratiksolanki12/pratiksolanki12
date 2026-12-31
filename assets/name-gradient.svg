@@ -1,32 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-labelledby="title desc">
   <title id="title">Hey, I'm Pratik Solanki</title>
-  <desc id="desc">Animated neon gradient greeting. The green, cyan, blue and purple colors continuously move from left to right.</desc>
+  <desc id="desc">Animated neon gradient greeting. Green and yellow colors continuously move across centered text.</desc>
   <defs>
     <linearGradient id="movingGradient" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1100" y2="0" spreadMethod="reflect">
-      <stop offset="0%" stop-color="#00E676"/>
-      <stop offset="25%" stop-color="#00CFA8"/>
-      <stop offset="50%" stop-color="#00A8FF"/>
-      <stop offset="75%" stop-color="#1769FF"/>
-      <stop offset="100%" stop-color="#7655FF"/>
+      <stop offset="0%" stop-color="#00C853"/>
+      <stop offset="25%" stop-color="#22C55E"/>
+      <stop offset="50%" stop-color="#84CC16"/>
+      <stop offset="75%" stop-color="#EAB308"/>
+      <stop offset="100%" stop-color="#FACC15"/>
       <animateTransform attributeName="gradientTransform" type="translate"
         values="-1100 0;1100 0;-1100 0" dur="7s" repeatCount="indefinite"/>
     </linearGradient>
-    <linearGradient id="lineGradient" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#00E676"/>
-      <stop offset="50%" stop-color="#00A8FF"/>
-      <stop offset="100%" stop-color="#7655FF"/>
-      <animate attributeName="x1" values="0%;100%;0%" dur="7s" repeatCount="indefinite"/>
-      <animate attributeName="x2" values="100%;0%;100%" dur="7s" repeatCount="indefinite"/>
-    </linearGradient>
-    <filter id="glow" x="-20%" y="-80%" width="140%" height="260%">
-      <feGaussianBlur stdDeviation="4" result="blur"/>
-      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
   </defs>
-  <g font-family="Inter, Arial, Helvetica, sans-serif" font-size="68" font-weight="800" letter-spacing="-2" fill="url(#movingGradient)">
-    <text x="28" y="96">Hey</text>
-    <text x="180" y="96" font-family="Arial, 'Segoe UI Emoji', sans-serif" font-size="66" fill="#F6C453">👋</text>
-    <text x="258" y="96">, I'm Pratik Solanki</text>
-  </g>
-  <path d="M28 119 H1172" stroke="url(#lineGradient)" stroke-width="3" opacity=".95" filter="url(#glow)"/>
+  <text x="50%" y="96"
+        text-anchor="middle"
+        font-family="Inter, Arial, Helvetica, sans-serif"
+        font-size="68"
+        font-weight="800"
+        letter-spacing="-2"
+        fill="url(#movingGradient)">Hey <tspan font-family="Arial, 'Segoe UI Emoji', 'Apple Color Emoji', 'Noto Color Emoji', sans-serif" font-size="66" fill="#EAB308">👋</tspan>, I'm Pratik Solanki</text>
 </svg>
